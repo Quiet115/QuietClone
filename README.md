@@ -7,10 +7,14 @@ Abre **varias copias de la misma app, cada una con su propia sesion**, sin cerra
 - **Windows** (Android mas adelante).
 - **No modifica las apps** que clonas, no esconde tu identidad ni evita protecciones: abre cada app con su propia carpeta de datos.
 
-## Version 0.0.1 (primera prueba)
-Solo **Claude Desktop**, solo **linea de comandos**. La interfaz grafica y la conexion para IA (MCP) vienen despues.
+## Version 0.0.2
+Solo **Claude Desktop** por ahora. Ahora con **ventana** (menu Inicio > QuietClone) y, si prefieres, tambien por linea de comandos. La conexion para IA (MCP) viene despues.
 
-Descarga `QuietClone-0.0.1-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
+- Crea, abre, cierra y borra clones desde la ventana; inicia sesion (Google o correo) en cada uno.
+- **Accesos directos con nombre e icono propios**: por ejemplo "Claude 2" o "Claude Trabajo", con los colores del icono intercambiados, otro color, o tu propia imagen PNG.
+- Se maneja con teclado y expone sus controles a los lectores de pantalla (comprobado con la API de accesibilidad de Windows; falta probarlo con un lector real).
+
+Descarga `QuietClone-0.0.2-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
 
 ```powershell
 quietclone apps                    # apps compatibles instaladas
@@ -19,8 +23,11 @@ quietclone login Trabajo           # abre el clon e inicia sesion (Google o corr
 quietclone open Trabajo            # abrirlo cuando quieras
 quietclone close Trabajo           # cerrar solo ese clon
 quietclone list                    # tus clones
+quietclone shortcut Trabajo --name "Claude Trabajo"   # acceso directo en el escritorio
 quietclone delete Trabajo --yes    # borra el clon y su sesion
 ```
+
+Un clon empieza vacio: no trae las carpetas ni las sesiones de Claude Code de tu otro equipo ni de la app original, porque esas viven en cada equipo y en cada carpeta de datos. Lo que se guarda en tu cuenta en la nube si aparece al iniciar sesion.
 
 ## Aviso
 Cada persona es responsable de cumplir los terminos de cada app que clona. QuietClone no esta afiliada a las apps que abre. Ver `LICENSE.txt` y los avisos de terceros incluidos en el instalador.
