@@ -7,14 +7,15 @@ Abre **varias copias de la misma app, cada una con su propia sesion**, sin cerra
 - **Windows** (Android mas adelante).
 - **No modifica las apps** que clonas, no esconde tu identidad ni evita protecciones: abre cada app con su propia carpeta de datos.
 
-## Version 0.0.2
+## Version 0.0.3
 Solo **Claude Desktop** por ahora. Ahora con **ventana** (menu Inicio > QuietClone) y, si prefieres, tambien por linea de comandos. La conexion para IA (MCP) viene despues.
 
 - Crea, abre, cierra y borra clones desde la ventana; inicia sesion (Google o correo) en cada uno.
 - **Accesos directos con nombre e icono propios**: por ejemplo "Claude 2" o "Claude Trabajo", con los colores del icono intercambiados, otro color, o tu propia imagen PNG.
+- **Se actualiza desde la propia app**: boton "Buscar actualizaciones" (o `quietclone update --install`). Solo usa internet cuando lo pulsas; descarga el instalador de esta pagina, comprueba su SHA-256 y lo instala. La busqueda automatica al abrir esta apagada por defecto. Quien tenga la 0.0.1 o la 0.0.2 debe instalar la 0.0.3 a mano una vez.
 - Se maneja con teclado y expone sus controles a los lectores de pantalla (comprobado con la API de accesibilidad de Windows; falta probarlo con un lector real).
 
-Descarga `QuietClone-0.0.2-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
+Descarga `QuietClone-0.0.3-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
 
 ```powershell
 quietclone apps                    # apps compatibles instaladas
@@ -24,6 +25,7 @@ quietclone open Trabajo            # abrirlo cuando quieras
 quietclone close Trabajo           # cerrar solo ese clon
 quietclone list                    # tus clones
 quietclone shortcut Trabajo --name "Claude Trabajo"   # acceso directo en el escritorio
+quietclone update --install        # busca una version nueva y la instala
 quietclone delete Trabajo --yes    # borra el clon y su sesion
 ```
 
