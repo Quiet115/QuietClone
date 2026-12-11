@@ -7,16 +7,16 @@ Abre **varias copias de la misma app, cada una con su propia sesion**, sin cerra
 - **Windows** (Android mas adelante).
 - **No modifica las apps** que clonas, no esconde tu identidad ni evita protecciones: abre cada app con su propia carpeta de datos.
 
-## Version 0.0.4
+## Version 0.0.5
 Solo **Claude Desktop** por ahora. Ahora con **ventana** (menu Inicio > QuietClone) y, si prefieres, tambien por linea de comandos. La conexion para IA (MCP) viene despues.
 
 - Crea, abre, cierra y borra clones desde la ventana; inicia sesion (Google o correo) en cada uno.
 - **Accesos directos con nombre e icono propios**: por ejemplo "Claude 2" o "Claude Trabajo", con los colores del icono intercambiados, otro color, o tu propia imagen PNG.
-- **Se actualiza desde la propia app**: boton "Buscar actualizaciones" (o `quietclone update --install`). Solo usa internet cuando lo pulsas; descarga el instalador de esta pagina, comprueba su SHA-256 y lo instala. La busqueda automatica al abrir esta apagada por defecto. Quien tenga la 0.0.1 o la 0.0.2 debe instalar la 0.0.4 a mano una vez.
-- **Abre en mas equipos**: si la tarjeta de video falla, prueba con el render por software de Windows y luego con OpenGL; si nada funciona, muestra el motivo y lo guarda en `%LOCALAPPDATA%\QuietClone\gui.log`. Puedes forzar un modo con la variable `QUIETCLONE_RENDER=warp` o `glow`.
+- **Se actualiza desde la propia app**: boton "Buscar actualizaciones" (o `quietclone update --install`). Solo usa internet cuando lo pulsas; descarga el instalador de esta pagina, comprueba su SHA-256 y lo instala. La busqueda automatica al abrir esta apagada por defecto. Quien tenga la 0.0.1 o la 0.0.2 debe instalar la 0.0.5 a mano una vez.
+- **Abre en mas equipos**: la ventana busca la tarjeta de video solo con DirectX 12 y corre en un proceso vigilado; si el driver grafico se cae (por ejemplo el OpenGL de algunas Radeon), prueba con el render por software de Windows y luego con OpenGL, y recuerda el modo que funciono. Si nada funciona, muestra el motivo y lo guarda en `%LOCALAPPDATA%\QuietClone\gui.log`. Puedes forzar un modo con `QUIETCLONE_RENDER=gpu`, `warp` o `glow`.
 - Se maneja con teclado y expone sus controles a los lectores de pantalla (comprobado con la API de accesibilidad de Windows; falta probarlo con un lector real).
 
-Descarga `QuietClone-0.0.4-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
+Descarga `QuietClone-0.0.5-setup.exe` (instala solo para tu usuario, sin administrador) o el ZIP portable. Comprueba el SHA-256 en `SHA256SUMS.txt`. El instalador **no esta firmado**, asi que Windows SmartScreen puede avisarte.
 
 ```powershell
 quietclone apps                    # apps compatibles instaladas
