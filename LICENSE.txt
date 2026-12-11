@@ -1,0 +1,18 @@
+QuietClone 0.0.1 - Terminos de uso
+
+1. QuietClone es gratuita. Puedes instalarla y usarla sin costo, para uso personal o profesional.
+2. El codigo fuente es privado. No se autoriza redistribuir una version modificada ni extraer o
+   revender partes del programa. Puedes compartir el instalador original sin cambios.
+3. QuietClone no modifica las aplicaciones que clonas, no esconde tu identidad ni evita ninguna
+   proteccion. Abre cada app con una carpeta de datos propia en tu equipo. No usa internet y no
+   envia datos a ninguna parte.
+4. Cada persona es responsable de cumplir los terminos y condiciones de cada aplicacion que
+   clona (por ejemplo, las reglas de Claude, WhatsApp, Steam o Riot sobre varias cuentas).
+5. La carpeta de datos de un clon guarda su sesion (inicio de sesion). Protegela como proteges
+   tu cuenta. Borrar un clon elimina esa carpeta y no se puede deshacer.
+6. El programa se entrega "tal cual", sin garantia de ningun tipo. Los autores no responden por
+   perdidas de datos, cuentas suspendidas ni otros danos derivados de su uso.
+7. Los nombres y logotipos de otras aplicaciones pertenecen a sus duenos; QuietClone no esta
+   afiliada a ellos ni respaldada por ellos.
+
+Esta licencia no es asesoria legal.
